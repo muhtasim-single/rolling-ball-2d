@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolling Ball 2D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game-container">
+        <header class="game-header">
+            <p class="eyebrow">PRACTICE CREATE TASK</p>
+            <h1>ROLLING <span>BALL</span> 2D</h1>
+            <p class="subtitle">Dodge obstacles & collect stars.</p>
+        </header>
+
+        <section id="menu" class="screen menu-screen">
+            <div class="menu-ball">●</div>
+            <h2>Ready to play?</h2>
+            <p>Move left and right to avoid the obstacles.</p>
+            <p>Collect stars to earn points</p>
+            <button id="startBtn" class="primary-btn">START GAME</button>
+            <p class="best-label">BEST TIME: <span id="menuBest">0s</span></p>
+            <p class="help-text"> Arrow keys or A / D to move. Space to pause</p>
+        </section>
+
+        <section id="gamescene" class="screen game-screen hidden">
+            <div class="hud">
+                <div class="hud-item">
+                    <span class="hud-label">TIME</span>
+                    <strong id="score">0s</strong>
+                </div>
+                <div class="hud-item">
+                    <span class="hud-label">STARS</span>
+                    <strong id="stars">0</strong>
+                </div>
+                <div class="hud-item">
+                    <span class="hud-label">SPEED</span>
+                    <strong id="speed">1</strong>
+                </div>
+                <div class="hud-item">
+                    <span class="hud-label">BEST</span>
+                    <strong id="besttime">0s</strong>
+                </div>
+            </div>
+
+            <div class="canvas-wrap">
+                <canvas id="canvas" width="900" height="600"
+                    aria-label="Rolling Ball 2D game"></canvas>
+
+                <div id="pauseoverlay" class="overlay hidden">
+                    <h2>PAUSED</h2>
+                    <p>Resume to play.</p>
+                    <button id="resumeBtn" class="primary-btn">RESUME</button>
+                    <button id="pauseMenuBtn" class="secondary-btn">GO BACK</button>
+                </div>
+            </div>
+
+            <div class="game-controls">
+                <button id="pausebutton" class="secondary-btn">PAUSE</button>
+            </div>
+
+            <p class="help-text">Use Arrow keys or A / D to move. Avoid the obstacles!</p>
+        </section>
+
+        <section id="gameover" class="screen result-screen hidden">
+            <p class="eyebrow">RUN COMPLETE</p>
+            <h2>GAME OVER</h2>
+            <p class="result-description">You hit an obstacle!</p>
+
+            <div class="result-stats">
+                <div>
+                    <span class="hud-label">SURVIVAL TIME</span>
+                    <strong id="finalscore">0s</strong>
+                </div>
+                <div>
+                    <span class="hud-label">STARS COLLECTED</span>
+                    <strong id="finalstars">0</strong>
+                </div>
+            </div>
+
+            <p id="resultmessage">Try again</p>
+            <button id="restartBtn" class="primary-btn">PLAY AGAIN</button>
+            <button id="menuBtn" class="secondary-btn">MAIN MENU</button>
+        </section>
+
+        <footer>ROLLING BALL 2D</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
